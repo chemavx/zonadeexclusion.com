@@ -1259,6 +1259,12 @@
   "sha256": "7dd5c3de81b1f8085f322d2dfffe85997fb3782ebe579b59ccdf365d13f8ec62",
   "tipo": "image/webp"
  },
+ "/content/images/size/w1200/2026/10/es-tassili-najjer-cabezas-redondas-antiguos-astronautas-infografia.webp": {
+  "code": 200,
+  "fichero": "content/images/size/w1200/2026/10/es-tassili-najjer-cabezas-redondas-antiguos-astronautas-infografia.webp",
+  "sha256": "8e0ef952f109f41e6efce247f490037b07e051f5c1db77652ef0e20fe386f52f",
+  "tipo": "image/webp"
+ },
  "/content/images/size/w1200/2026/10/es-triangulo-junio-2026-aaro-fbi-dos-expedientes-infografia.webp": {
   "code": 200,
   "fichero": "content/images/size/w1200/2026/10/es-triangulo-junio-2026-aaro-fbi-dos-expedientes-infografia.webp",
@@ -3060,7 +3066,7 @@
  "/tassili-najjer-cabezas-redondas-antiguos-astronautas/": {
   "code": 200,
   "fichero": "tassili-najjer-cabezas-redondas-antiguos-astronautas/index.html",
-  "sha256": "322285c6d700317f4afd70f7dbdaf8cb5e5e2a4da1509c25f9efe323dc417814",
+  "sha256": "a79fe89afda55de53fe667345ffcf55434c080c3d580e19cca7499ae61ac89a8",
   "tipo": "text/html"
  },
  "/teheran-1976-cazas-f-4-ovni/": {
