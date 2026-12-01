@@ -272,7 +272,7 @@
  "/cefaa-chile-unidad-oficial-ovni/": {
   "code": 200,
   "fichero": "cefaa-chile-unidad-oficial-ovni/index.html",
-  "sha256": "ff10fd1f8348d0e52e5f35f87773e92792e878019140ba1dc7579480bd96c376",
+  "sha256": "dd7713c7e21c0af72fc72c6e6fbe673d84c04e93cb9f32c4fc592c549ddd05ea",
   "tipo": "text/html"
  },
  "/chiles-whitted-1948-piloto-eastern-airlines-ovni/": {
@@ -2868,19 +2868,19 @@
  "/sitemap-authors.xml": {
   "code": 200,
   "fichero": "sitemap-authors.xml",
-  "sha256": "aa598a03574c9ca231bf24bbcce0aeddfc9e4e412033f9213d82ab245a463f61",
+  "sha256": "eed4c262962d394792fd6fd51b7b53d72912d274f808a6e840090c03703a70ea",
   "tipo": "text/xml"
  },
  "/sitemap-pages.xml": {
   "code": 200,
   "fichero": "sitemap-pages.xml",
-  "sha256": "2662452c227cab7f4af3f012cb2982a8c3d44d5c6c6bd754b484e34c9a844a3f",
+  "sha256": "8266f37cf23fe22bb30bdb50e17fb5dce2654f0a2a5001366a33d05884ca435d",
   "tipo": "text/xml"
  },
  "/sitemap-posts.xml": {
   "code": 200,
   "fichero": "sitemap-posts.xml",
-  "sha256": "7a5f20b457cc4b1428558b0194e9a0acdbf5ebd9cb44088f2e6eb094a7cf57ab",
+  "sha256": "60b0c58be6a1c4ccb1f4d775a5c0ca4910152033fdaf1dac3dfa9b023caea329",
   "tipo": "text/xml"
  },
  "/sitemap-tags.xml": {
@@ -2892,7 +2892,7 @@
  "/sitemap.xml": {
   "code": 200,
   "fichero": "sitemap.xml",
-  "sha256": "f34aee55c895e176634b97d6168971175967f592793ce352fedbb35a302a0016",
+  "sha256": "d2ddd7bb59b9802d5fa71d3d9cd5b2dc7f1b0b129d0f3916abb8ca519843566d",
   "tipo": "text/xml"
  },
  "/sitemap.xsl": {
