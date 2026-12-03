@@ -2,31 +2,31 @@
  "/": {
   "code": 200,
   "fichero": "index.html",
-  "sha256": "78cd099e78d1bd38863cdbca84509b36931a9808b21018ff18ba0fd12101f779",
+  "sha256": "bae6574df7eeb67fa50f64f5b87695d4b4ab993fe36963ba0533db23f9a2ec20",
   "tipo": "text/html"
  },
  "/222-archivos-ovni-desclasificados-pentagono-2026/": {
   "code": 200,
   "fichero": "222-archivos-ovni-desclasificados-pentagono-2026/index.html",
-  "sha256": "5fb4f43aad82dda3cc3ccaab9d3a9c2d0f40156fc648929cce97da0d3ae54d9b",
+  "sha256": "fb5df279ddeee52267395a7aca3f7166e325725ec0b9aadd2a56c6253db4f840",
   "tipo": "text/html"
  },
  "/aaro-2024-ocho-decadas-investigacion-oficial/": {
   "code": 200,
   "fichero": "aaro-2024-ocho-decadas-investigacion-oficial/index.html",
-  "sha256": "ed237833eb3af1edf8a0479469562c51d2a2ba976e8c455a391e051649487ed1",
+  "sha256": "38614c8de0f7b03932ffa03c365ba1fdaa03aa80e3a98259134d73e8a793da2c",
   "tipo": "text/html"
  },
  "/aaro-vs-grusch-pentagono-testimonio-contradiccion/": {
   "code": 200,
   "fichero": "aaro-vs-grusch-pentagono-testimonio-contradiccion/index.html",
-  "sha256": "41404b4d4616562dc3193bc086ac7abb65da9d2251b78a20b52bb5d5c9e0ff25",
+  "sha256": "ba12e3068f867b095d8f01e0001c9b01632ef28b887a88c6a4923a3cb7bd53bb",
   "tipo": "text/html"
  },
  "/aawsap-37-dird-lista-completa-contrato/": {
   "code": 200,
   "fichero": "aawsap-37-dird-lista-completa-contrato/index.html",
-  "sha256": "b68f54fc6f177c87918f7d46629e39b6dc2307159fdc5bed3dc2dd874305b3bc",
+  "sha256": "376f6d690d51da4ca23a934928b602ab4d6e6f4cb7220c8d58c6c59f60f78085",
   "tipo": "text/html"
  },
  "/about/": {
@@ -38,19 +38,19 @@
  "/archivos-pursue-uap-bases-nucleares-desclasificado/": {
   "code": 200,
   "fichero": "archivos-pursue-uap-bases-nucleares-desclasificado/index.html",
-  "sha256": "af8212bca2a12f789b784d0aaadfe501bd670f375620900965fafbc10819d495",
+  "sha256": "b9fa3b217cf41b7ee7f2a22ee76485d28acf13b645cfa3c19d7436ff4f20d8e9",
   "tipo": "text/html"
  },
  "/area-51-2013-desclasificacion-cia/": {
   "code": 200,
   "fichero": "area-51-2013-desclasificacion-cia/index.html",
-  "sha256": "143c4a9040798cbc5d37d63b028f360d787d13277b69fcfd192b74e68aa1467f",
+  "sha256": "7b53c54b123d6d95b2a607084d44ecb0e9dcd80093b4e17c689bb9e97a00d72c",
   "tipo": "text/html"
  },
  "/ariel-school-1994-zimbabwe-encuentro-ovni/": {
   "code": 200,
   "fichero": "ariel-school-1994-zimbabwe-encuentro-ovni/index.html",
-  "sha256": "74edc2a5e6a761ab3c58a5904da5829c2d328875dc07f1103e6416f0bb192043",
+  "sha256": "860447e20317af94e5c788e54a150bdedceba1b32464186170253acaf7800152",
   "tipo": "text/html"
  },
  "/assets/built/main.min.js": {
@@ -194,97 +194,103 @@
  "/author/chemavx/": {
   "code": 200,
   "fichero": "author/chemavx/index.html",
-  "sha256": "c3a93a5bde92740f58fe9c7216b4762982c64f9d0f46b685c54d0420170851c1",
+  "sha256": "2195e568f3120efe0b6054b4b439e36c9f753c8a9464809f82dbbf9d421bfa60",
   "tipo": "text/html"
  },
  "/author/chemavx/page/2/": {
   "code": 200,
   "fichero": "author/chemavx/page/2/index.html",
-  "sha256": "d4bf66fdca2955884e369dba34f0bb6e78393cb6515c07e0c16947108f45e377",
+  "sha256": "f9db2a3378d4c94484ac6a6becefa3556cdda2e9d43d42d58c3a67e3299e5994",
   "tipo": "text/html"
  },
  "/author/chemavx/page/3/": {
   "code": 200,
   "fichero": "author/chemavx/page/3/index.html",
-  "sha256": "81b0a522efd7a1cf43cc80efd0d0bc885648ae78a90d97569f4356a8b326643a",
+  "sha256": "28244caac3bac5b1267d4023c101fdd64728a5faf4a3309e8768ba91ad886800",
   "tipo": "text/html"
  },
  "/author/chemavx/page/4/": {
   "code": 200,
   "fichero": "author/chemavx/page/4/index.html",
-  "sha256": "77b8fdbf14497afc158099d1ba6f9061d5458b2c93c89fd72c0fdf9d1fd4bdeb",
+  "sha256": "5d4e3cfc8ad019ef6b2ea3f0b3bfd424e2a8fa319fbf056955e1d850613548b8",
   "tipo": "text/html"
  },
  "/author/chemavx/page/5/": {
   "code": 200,
   "fichero": "author/chemavx/page/5/index.html",
-  "sha256": "3597dda101ef163861f0e9546957f6c7beee257c4035e6da349d17603f70c352",
+  "sha256": "59222fe8fa19545878801b6496c7c5e8a8bdf480950d469e6ac7ed006d382356",
   "tipo": "text/html"
  },
  "/author/chemavx/page/6/": {
   "code": 200,
   "fichero": "author/chemavx/page/6/index.html",
-  "sha256": "37202888db42022f7edfcf2b1d4d428dc6d05cea764c9e2e7a7f789bd3931af7",
+  "sha256": "6425ef9f83902f4fc911920f8ca47b1a1c407f32babebab71523516c4348f8d3",
   "tipo": "text/html"
  },
  "/author/chemavx/page/7/": {
   "code": 200,
   "fichero": "author/chemavx/page/7/index.html",
-  "sha256": "12b5f64372351abd1b74e51c0ac3ef1d8aaa9439ab01c20804fbbd43815a5281",
+  "sha256": "29f19c56cfc894d1232502f73fb6768dde7b96dceadd066fb2f6187064a85559",
   "tipo": "text/html"
  },
  "/batalla-los-angeles-1942-ovni-antiaereo/": {
   "code": 200,
   "fichero": "batalla-los-angeles-1942-ovni-antiaereo/index.html",
-  "sha256": "4b437ee79224d7f824fc0a31c87d40fb8c2c80f17c400596d8d098854290f336",
+  "sha256": "6c70341b2e302fb1a8feed4c34fb03535efb988e347c360b3f208002696bf450",
   "tipo": "text/html"
  },
  "/betty-y-barney-hill-1961-el-primer-caso-de-abduccion-extraterrestre-documentado/": {
   "code": 200,
   "fichero": "betty-y-barney-hill-1961-el-primer-caso-de-abduccion-extraterrestre-documentado/index.html",
-  "sha256": "d7eef7ee7327baa775947922b2f2d13ec540a99ac76f47732231f1f4188bff27",
+  "sha256": "2325ca59c904dfe872930a997eca72b6f4284c4bd569104b26e958933b6574fd",
   "tipo": "text/html"
  },
  "/campeche-2004-los-once-ovnis-que-solo-veia-el-infrarrojo/": {
   "code": 200,
   "fichero": "campeche-2004-los-once-ovnis-que-solo-veia-el-infrarrojo/index.html",
-  "sha256": "8f782aaae290022ea56298f096ee98c2c3aaba4341d789a4f401f3d3faf77026",
+  "sha256": "dc82337daa666e6acb0bf8ca592c7ba44175a93df90d18caded7798d0886626d",
   "tipo": "text/html"
  },
  "/cash-landrum-1980-demanda-ovni-tribunal-federal/": {
   "code": 200,
   "fichero": "cash-landrum-1980-demanda-ovni-tribunal-federal/index.html",
-  "sha256": "a755fb1b7a3f3137b9ead407a2903b1988931a75010268023eb8d9aef357e4b7",
+  "sha256": "8712fc64c109a5d3e8338cd90b321ca2a01cf8ca1cb5073486f632daa359f4fd",
   "tipo": "text/html"
  },
  "/caso-ummo-1966-fraude-ovni-espana/": {
   "code": 200,
   "fichero": "caso-ummo-1966-fraude-ovni-espana/index.html",
-  "sha256": "a96e2e17b5aca311e945acc83016d9760a7c0aec0568c6fd380c03ec0f85607e",
+  "sha256": "061d1173ef93baee5570c2d60e9622ba34a73aba70e580c7823ef3d866340235",
   "tipo": "text/html"
  },
  "/catalina-1949-1955-expedientes-uap-sin-resolver-pursue/": {
   "code": 200,
   "fichero": "catalina-1949-1955-expedientes-uap-sin-resolver-pursue/index.html",
-  "sha256": "20385b29c1813cf55bc42699ed78e01d27448fc04473059a6682afbd05c50d29",
+  "sha256": "202dc32dcd94e9f2df627783bf1b5c97b8352326f1387123cf720df06ad1110f",
   "tipo": "text/html"
  },
  "/cefaa-chile-unidad-oficial-ovni/": {
   "code": 200,
   "fichero": "cefaa-chile-unidad-oficial-ovni/index.html",
-  "sha256": "dd7713c7e21c0af72fc72c6e6fbe673d84c04e93cb9f32c4fc592c549ddd05ea",
+  "sha256": "87d849459773ac2993c0cf28b559dc42889708e8b8920c913c6f185ec65978f9",
   "tipo": "text/html"
  },
  "/chiles-whitted-1948-piloto-eastern-airlines-ovni/": {
   "code": 200,
   "fichero": "chiles-whitted-1948-piloto-eastern-airlines-ovni/index.html",
-  "sha256": "85536992d3448c0f72d57f6f9f9edbba85b6f699cf87e57577ca6484a6e9b28a",
+  "sha256": "49e91d8eaceb4705c4e659c8c72ff47f945f8752a3c15c716c5c014264631e95",
+  "tipo": "text/html"
+ },
+ "/cientificos-muertos-teoria-youtube-casa-blanca-2026/": {
+  "code": 200,
+  "fichero": "cientificos-muertos-teoria-youtube-casa-blanca-2026/index.html",
+  "sha256": "4fdfde24962d86b6cb118bc427d400602f899bf6709fa2c3809d7e72d8508527",
   "tipo": "text/html"
  },
  "/colares-1977-operacion-prato-chupa-chupa/": {
   "code": 200,
   "fichero": "colares-1977-operacion-prato-chupa-chupa/index.html",
-  "sha256": "f84e501d40c5fa3690b4b7d934f669560034db2e851ba760928840f764212a58",
+  "sha256": "3c98d6b9b155d24ea75a3a2cd744d976b402a1064bcfad2ec587eef4208b5ef2",
   "tipo": "text/html"
  },
  "/content/images/2026/05/albert-antony-HWQXIYbs8PM-unsplash.jpg": {
@@ -507,6 +513,12 @@
   "code": 200,
   "fichero": "content/images/2026/10/colares-1977-operacion-prato-chupa-chupa-infographic.webp",
   "sha256": "d0ed59d21ddd9f2ee1ec56e6be1ddf8c7f8da18508e5d74671f1feff04e3c52b",
+  "tipo": "image/webp"
+ },
+ "/content/images/2026/10/es-cientificos-muertos-teoria-youtube-casa-blanca-2026-infografia.webp": {
+  "code": 200,
+  "fichero": "content/images/2026/10/es-cientificos-muertos-teoria-youtube-casa-blanca-2026-infografia.webp",
+  "sha256": "895d70ae77a4bc759696685f16133ef3f19f14028c531d79495ef870b36a1f98",
   "tipo": "image/webp"
  },
  "/content/images/2026/10/es-fragmentos-1962-1964-la-palabra-que-borraron-del-papel-publi-infografia.webp": {
@@ -927,6 +939,12 @@
   "code": 200,
   "fichero": "content/images/size/w1140/2026/10/colares-1977-operacion-prato-chupa-chupa-infographic.webp",
   "sha256": "272e218057c8bd13ceef5a02779db9be5f288a2087ef8b088fd19f6b5a8f16a7",
+  "tipo": "image/webp"
+ },
+ "/content/images/size/w1140/2026/10/es-cientificos-muertos-teoria-youtube-casa-blanca-2026-infografia.webp": {
+  "code": 200,
+  "fichero": "content/images/size/w1140/2026/10/es-cientificos-muertos-teoria-youtube-casa-blanca-2026-infografia.webp",
+  "sha256": "5267298175a92dafefa9905ca1e7906415b9f86191dbebe2b31183676297d9d7",
   "tipo": "image/webp"
  },
  "/content/images/size/w1140/2026/10/es-fragmentos-1962-1964-la-palabra-que-borraron-del-papel-publi-infografia.webp": {
@@ -1511,6 +1529,12 @@
   "sha256": "6c9e398c05a955f454cb25e56acadf4b76f76c196be65d80a98568260255690f",
   "tipo": "image/webp"
  },
+ "/content/images/size/w400/2026/10/es-cientificos-muertos-teoria-youtube-casa-blanca-2026-infografia.webp": {
+  "code": 200,
+  "fichero": "content/images/size/w400/2026/10/es-cientificos-muertos-teoria-youtube-casa-blanca-2026-infografia.webp",
+  "sha256": "6a130a89e5f7a315d3cd78f7078a19fde2bec64b1440bab2536ab2c624522c58",
+  "tipo": "image/webp"
+ },
  "/content/images/size/w400/2026/10/es-fragmentos-1962-1964-la-palabra-que-borraron-del-papel-publi-infografia.webp": {
   "code": 200,
   "fichero": "content/images/size/w400/2026/10/es-fragmentos-1962-1964-la-palabra-que-borraron-del-papel-publi-infografia.webp",
@@ -1923,6 +1947,12 @@
   "code": 200,
   "fichero": "content/images/size/w750/2026/10/colares-1977-operacion-prato-chupa-chupa-infographic.webp",
   "sha256": "ea38fa28d1a63c85254cd37a92bae69217a60b7eb5c7a1c17216b3c9ceabd5dd",
+  "tipo": "image/webp"
+ },
+ "/content/images/size/w750/2026/10/es-cientificos-muertos-teoria-youtube-casa-blanca-2026-infografia.webp": {
+  "code": 200,
+  "fichero": "content/images/size/w750/2026/10/es-cientificos-muertos-teoria-youtube-casa-blanca-2026-infografia.webp",
+  "sha256": "0bf1d312ee16d5bae2911779ad0f0c50b52107ddcc31a23b2308ab2c2fc12be3",
   "tipo": "image/webp"
  },
  "/content/images/size/w750/2026/10/es-fragmentos-1962-1964-la-palabra-que-borraron-del-papel-publi-infografia.webp": {
@@ -2339,6 +2369,12 @@
   "sha256": "daf4a9b940d415eabf0395e8211d343190f016c1709abf7c0630656fb542c978",
   "tipo": "image/webp"
  },
+ "/content/images/size/w960/2026/10/es-cientificos-muertos-teoria-youtube-casa-blanca-2026-infografia.webp": {
+  "code": 200,
+  "fichero": "content/images/size/w960/2026/10/es-cientificos-muertos-teoria-youtube-casa-blanca-2026-infografia.webp",
+  "sha256": "a62e8457a1f12923c7cbbf4bcea9a906e9fb0813499dbfa01ca89d78bf25b5df",
+  "tipo": "image/webp"
+ },
  "/content/images/size/w960/2026/10/es-fragmentos-1962-1964-la-palabra-que-borraron-del-papel-publi-infografia.webp": {
   "code": 200,
   "fichero": "content/images/size/w960/2026/10/es-fragmentos-1962-1964-la-palabra-que-borraron-del-papel-publi-infografia.webp",
@@ -2564,31 +2600,31 @@
  "/eeuu-desclasifica-162-archivos-secretos-sobre-ovnis-y-vida-extraterrestre-el-pentagono-abre-sus-bovedas/": {
   "code": 200,
   "fichero": "eeuu-desclasifica-162-archivos-secretos-sobre-ovnis-y-vida-extraterrestre-el-pentagono-abre-sus-bovedas/index.html",
-  "sha256": "e92ff4ae3acf70bf166b7fa124c47aa694dca66600b875185d138fd3b6ef4ab2",
+  "sha256": "eb3da058c3f11d9320ca279c1224d910e5fc7b405977dbc6443ee7f9eb0b4462",
   "tipo": "text/html"
  },
  "/el-incidente-nimitz-2004-cuando-pilotos-de-caza-f-18-se-toparon-con-lo-inexplicable/": {
   "code": 200,
   "fichero": "el-incidente-nimitz-2004-cuando-pilotos-de-caza-f-18-se-toparon-con-lo-inexplicable/index.html",
-  "sha256": "7da0ebe1096e05d06c5ed946737b1e29461e00b9788a0c6276f65a93859c0d62",
+  "sha256": "358bba0863b55730424de3797b298c582ae73ceb54adcea2ee80e56938db01ab",
   "tipo": "text/html"
  },
  "/el-incidente-ovni-de-rendlesham-forest-1980-el-caso-mas-documentado-de-la-historia-militar-britanica/": {
   "code": 200,
   "fichero": "el-incidente-ovni-de-rendlesham-forest-1980-el-caso-mas-documentado-de-la-historia-militar-britanica/index.html",
-  "sha256": "51a7f38f2050c4e6e9c1c25d915fe6f8a915ac4f487df4b13396f7f53191d07a",
+  "sha256": "55965b0ff908946131f9ce818690e97611dd1d3ae05b5c030332f93bacb87b6e",
   "tipo": "text/html"
  },
  "/el-testimonio-de-david-grusch-el-denunciante-que-cambio-la-conversacion-sobre-ovnis-en-el-congreso-de-ee-uu/": {
   "code": 200,
   "fichero": "el-testimonio-de-david-grusch-el-denunciante-que-cambio-la-conversacion-sobre-ovnis-en-el-congreso-de-ee-uu/index.html",
-  "sha256": "09715c1d93b80a5624762f74fa59f81bdb17361d0015961d07e473f7294192ef",
+  "sha256": "0517fc7b5ab52cbe60b2ae173cd6b78ca5e5552faaf259dba3e9b4ddbe962765",
   "tipo": "text/html"
  },
  "/expedientes-ovni-espana-desclasificados/": {
   "code": 200,
   "fichero": "expedientes-ovni-espana-desclasificados/index.html",
-  "sha256": "c33d8c4bfbdef0b44bac1c57529012d617e1c79023f4798622c29b3c197cd656",
+  "sha256": "0328951f88029b342d494cb651642c2900f3c9245b01572203452c7f380259b2",
   "tipo": "text/html"
  },
  "/favicon.ico": {
@@ -2598,25 +2634,25 @@
  "/fragmentos-espaciales-1962-1964-nasa-palabra-analizar/": {
   "code": 200,
   "fichero": "fragmentos-espaciales-1962-1964-nasa-palabra-analizar/index.html",
-  "sha256": "7058822ffa0012f12bfb730151a36c745191dcb77429e41410e409401286737c",
+  "sha256": "b0a491d0d9e717bebdfd75ad48cf4dab37eac568b26481a8db66c75245cc5e68",
   "tipo": "text/html"
  },
  "/gary-mckinnon-el-hacker-que-vio-algo-en-los-servidores-de-la-nasa/": {
   "code": 200,
   "fichero": "gary-mckinnon-el-hacker-que-vio-algo-en-los-servidores-de-la-nasa/index.html",
-  "sha256": "b36fa292458a2a63938e55456b1e0902f6af5b821c38cffe411c265be01ba5a5",
+  "sha256": "23b593dc7fdf7adad11e5ce8ce7d03e7d2070c1ce4f19c414fc509c8e17cd8e2",
   "tipo": "text/html"
  },
  "/gimbal-gofast-uap-uss-theodore-roosevelt-2015/": {
   "code": 200,
   "fichero": "gimbal-gofast-uap-uss-theodore-roosevelt-2015/index.html",
-  "sha256": "a1aad8dc1060507521d9df29d6fd8bf0369ba011987c3c9be6aa6919aa22c78a",
+  "sha256": "db26b2af1f9270cfc50d8e6c0becc3df460ce300329b584d6817ce3cb96648dc",
   "tipo": "text/html"
  },
  "/grusch-capitolio-9-junio-2026-divulgacion-uap/": {
   "code": 200,
   "fichero": "grusch-capitolio-9-junio-2026-divulgacion-uap/index.html",
-  "sha256": "1f6365de2e6a216d85caf7fab3bf61374ce5d68999a07d8e3767819769cf6ca0",
+  "sha256": "b8d11dfdb63d7ff7dc1c7311ab51f86288d3f704e769d4bcce6ecc7b996af963",
   "tipo": "text/html"
  },
  "/guia-completa-casos-ovni/": {
@@ -2628,145 +2664,145 @@
  "/immaculate-constellation-programa-secreto-pentagon-ovni/": {
   "code": 200,
   "fichero": "immaculate-constellation-programa-secreto-pentagon-ovni/index.html",
-  "sha256": "ef9729fce55222494e82a8b464be17930c0fea6f2e78ffebb42d6abf76affe1c",
+  "sha256": "06f559a604cf8cadaf7366e1af86898fbf0c6fdfcd5ed93a5033e5bdf1e6705c",
   "tipo": "text/html"
  },
  "/jal-1628-1986-alaska-luces-radar/": {
   "code": 200,
   "fichero": "jal-1628-1986-alaska-luces-radar/index.html",
-  "sha256": "64cd4feff92d73eb4ca01df4a44c0bbb0b17c879bcb9e1c1c02e38b4cb830f86",
+  "sha256": "e8ecf3b39150c0b4536255498d955cc222360e17d048c2eb12f3d902218e39dd",
   "tipo": "text/html"
  },
  "/kecksburg-1965-objeto-ejercito-pennsylvania/": {
   "code": 200,
   "fichero": "kecksburg-1965-objeto-ejercito-pennsylvania/index.html",
-  "sha256": "2dccef6bd7ca7ee88cd8f0f91ae2323c1ea37c1cbd853d3b56bb75da2d4cf60b",
+  "sha256": "34444549a046a048af8a0a45e77830a6e89292618c4f67284f3ff88eef78b1e1",
   "tipo": "text/html"
  },
  "/kenneth-arnold-1947-platillos-volantes/": {
   "code": 200,
   "fichero": "kenneth-arnold-1947-platillos-volantes/index.html",
-  "sha256": "5a2bf40cb4f861e87ff65e61de214e08eb9f19a769272c6202a0ca00fdc02b84",
+  "sha256": "d66877d436343162889632694c066708f01766eb9973ab406977f30347ccb50c",
   "tipo": "text/html"
  },
  "/la-explosion-de-luz-de-canarias-1976-testigos-militares-espanoles-desvelan-un-secreto-de-la-guerra-fria/": {
   "code": 200,
   "fichero": "la-explosion-de-luz-de-canarias-1976-testigos-militares-espanoles-desvelan-un-secreto-de-la-guerra-fria/index.html",
-  "sha256": "744e1b8047a320fc7b420bcb05e27c4834f1207e5861006852be61845212b768",
+  "sha256": "8f6dc52e775ae96bf4f4fa81b9c04177a1c8d06c7f33b6de9737fbac67bab31a",
   "tipo": "text/html"
  },
  "/la-noche-que-el-cielo-se-nego-a-revelar-sus-secretos-el-caso-manises-de-1979/": {
   "code": 200,
   "fichero": "la-noche-que-el-cielo-se-nego-a-revelar-sus-secretos-el-caso-manises-de-1979/index.html",
-  "sha256": "c946f6e91e076cdca128ac803984bbb4dcefbbf42000fa616e28e30a7bb8b636",
+  "sha256": "a1057ac23873bd9bc62d21cb53b987a909cac7ef2ae87a2f3eebadb57a4c62d9",
   "tipo": "text/html"
  },
  "/las-revelaciones-del-pentagono-sobre-uap-un-hito-historico-en-la-busqueda-de-la-verdad-sobre-fenomenos-anomalos-no-identificados/": {
   "code": 200,
   "fichero": "las-revelaciones-del-pentagono-sobre-uap-un-hito-historico-en-la-busqueda-de-la-verdad-sobre-fenomenos-anomalos-no-identificados/index.html",
-  "sha256": "d984f4543792cefe33d869476e726a347b1dce2a232d4314348de45293f5d0b7",
+  "sha256": "ea7e39ad71e45461d58058dcc57390d723d4708e3e0668f1c82d89c1c761eacd",
   "tipo": "text/html"
  },
  "/levelland-1957-coches-parados-texas/": {
   "code": 200,
   "fichero": "levelland-1957-coches-parados-texas/index.html",
-  "sha256": "f3a7553d96d7a0731fd327192d4b5fd288b04516745f84d2c95453225fa0c9d6",
+  "sha256": "b551836da3c388d1f106530fa0258bca2a9a90a74563610749e901a4c9b0f3f1",
   "tipo": "text/html"
  },
  "/los-villares-1996-el-encuentro-extraterrestre-que-marco-la-ufologia-espanola/": {
   "code": 200,
   "fichero": "los-villares-1996-el-encuentro-extraterrestre-que-marco-la-ufologia-espanola/index.html",
-  "sha256": "b3025cddf042b2727c1535364c51043ba22aa609a30d1651c2c586fbb70c8704",
+  "sha256": "1f27dd8485414b1f528d2e5f24208d9431b87ad0cf7cebdffda7aebafdb2c3cb",
   "tipo": "text/html"
  },
  "/malmstrom-1967-misiles-nucleares-sin-explicacion/": {
   "code": 200,
   "fichero": "malmstrom-1967-misiles-nucleares-sin-explicacion/index.html",
-  "sha256": "25cc7d96d59a1d892e15da2b2c3dba3374b5ed49ac6cef167a0a18b808381b79",
+  "sha256": "c4fce1fca5aa23136bb685defc6cace7f1bd7ba6f4512a1c6a30b11bc570ab5b",
   "tipo": "text/html"
  },
  "/mar-amarillo-pr104-estrella-seis-puntas-analisis-forense/": {
   "code": 200,
   "fichero": "mar-amarillo-pr104-estrella-seis-puntas-analisis-forense/index.html",
-  "sha256": "b318da988f0c45368b02c49b221439f2baff0758c66d627f110f89a51b9b966b",
+  "sha256": "aeb94995a4ddb4f0740954cf74cf870c423ba8982d9eef8dc04eed8228e3391a",
   "tipo": "text/html"
  },
  "/memorando-wilson-davis-2002-acceso-denegado/": {
   "code": 200,
   "fichero": "memorando-wilson-davis-2002-acceso-denegado/index.html",
-  "sha256": "b9c4b0eb94a16a58d9ccb9292db285c87bc5b0a409f45838f9a8a1d0bcb5969f",
+  "sha256": "8fc1f1abb6d9a6942b59e01fa942a31b87d713d53c600b4cfa81c712cb492afa",
   "tipo": "text/html"
  },
  "/mj-12-1984-documentos-falsificacion/": {
   "code": 200,
   "fichero": "mj-12-1984-documentos-falsificacion/index.html",
-  "sha256": "1be846bb7f2485337543dae05f0fa2ff27d92c2f17ba391932d543c48c2e20f1",
+  "sha256": "35d4f278ba5bfb24bb31003b351238ad531acace9f174a8f3b810f7a05079849",
   "tipo": "text/html"
  },
  "/oleada-belga-1989-1990-f-16-triangulo/": {
   "code": 200,
   "fichero": "oleada-belga-1989-1990-f-16-triangulo/index.html",
-  "sha256": "e14c9c8891981e66dc8e88dbdef9c670ea7ad022b22812bc2a90202a454282a9",
+  "sha256": "4337eb86522bc16bce151d5890892cf4406563e6c3840863e5dfa7a54632a5d1",
   "tipo": "text/html"
  },
  "/page/2/": {
   "code": 200,
   "fichero": "page/2/index.html",
-  "sha256": "838b728cc6c82bc16866cce8da33075a5582b8536017bcedb2d9377b71d7ea75",
+  "sha256": "1ca6001ce0d406dd7f729d67c1fb3c1dd1f47b7e5780e84f52d29a56fe520f51",
   "tipo": "text/html"
  },
  "/page/3/": {
   "code": 200,
   "fichero": "page/3/index.html",
-  "sha256": "3b24209200bdf1e462452ad9fcb0fa78828175caf80adeb7f86731fd516a07c1",
+  "sha256": "7bb14d4b962a3d2ccb6c0eb60691e4b74d26ec0f7bba01ce9275b958cae30c9e",
   "tipo": "text/html"
  },
  "/page/4/": {
   "code": 200,
   "fichero": "page/4/index.html",
-  "sha256": "69ee875962fdbb621241e692db1d2518c92c7a5a74e697448b70a5d873330dd6",
+  "sha256": "bfd2910e1123e04d2a76d25bf9a92edfb0a1e733fce5b3954269dda61a75b0c6",
   "tipo": "text/html"
  },
  "/page/5/": {
   "code": 200,
   "fichero": "page/5/index.html",
-  "sha256": "d4d409f72af3f7f29b193583139f97069e97e7423d24589ee044600804317de0",
+  "sha256": "61e527f3d6078b83dfb49ec6607f00d92be6794025e2b15a00a9f6cf7f15dc6a",
   "tipo": "text/html"
  },
  "/page/6/": {
   "code": 200,
   "fichero": "page/6/index.html",
-  "sha256": "46d84de3bb3b7c94f832742c7128f1ed6d1bae4655952e8e2d14ee26cb394ca8",
+  "sha256": "02e5fb19d873c7d86d6058eb58e6ae1aba91b49b06928c018379a965683de3a2",
   "tipo": "text/html"
  },
  "/page/7/": {
   "code": 200,
   "fichero": "page/7/index.html",
-  "sha256": "e0ae5b1299e93f02367dd2d7826458a7cce43836114b0d5a509a43cee827931a",
+  "sha256": "b4b97456f667a305e0eca4c41d930fb4dfc88d3bc3dfbdcde448683d9a1c8604",
   "tipo": "text/html"
  },
  "/pascagoula-1973-abduccion-hickson-parker/": {
   "code": 200,
   "fichero": "pascagoula-1973-abduccion-hickson-parker/index.html",
-  "sha256": "c2c322518a20e892e770db001da25b130239854081727a306f7568b399dd30d6",
+  "sha256": "df52e64676c986ea1c1eb673ae1f89dcd1f77a5e979c9063e147c65f6bfa6aef",
   "tipo": "text/html"
  },
  "/phoenix-lights-1997-la-noche-cuando-arizona-vio-lo-inexplicable/": {
   "code": 200,
   "fichero": "phoenix-lights-1997-la-noche-cuando-arizona-vio-lo-inexplicable/index.html",
-  "sha256": "debc5d87d648ba094d75231f9274c51187c7b4f89d9f3e88b27f8a669570c677",
+  "sha256": "3a8bd327d18f8e9bca25943b695ff4befb9863fddd27417a9b7a3de3964133a2",
   "tipo": "text/html"
  },
  "/proyecto-libro-azul-701-casos-sin-explicar/": {
   "code": 200,
   "fichero": "proyecto-libro-azul-701-casos-sin-explicar/index.html",
-  "sha256": "44071471b76f3d7f6105ef8f600113b372f70aad9514b06082e2f778806b0bb4",
+  "sha256": "ce97604d950d4508b2f27010208662b143783f6bded59385608ff5ca40ec912c",
   "tipo": "text/html"
  },
  "/proyecto-stargate-vision-remota-cia-1972-1995/": {
   "code": 200,
   "fichero": "proyecto-stargate-vision-remota-cia-1972-1995/index.html",
-  "sha256": "4eb975b802b3bf66232f3b0c0c4b320ce1e880db561c760d71952af8af975796",
+  "sha256": "f37915e22141064c56b315b83b90575aa2b8ea2c96fb8685f73334425db650df",
   "tipo": "text/html"
  },
  "/public/cards.min.css": {
@@ -2790,37 +2826,37 @@
  "/pursue-lote-3-cia-confesion-apollo-2026/": {
   "code": 200,
   "fichero": "pursue-lote-3-cia-confesion-apollo-2026/index.html",
-  "sha256": "d27683fdde7e14db55571bea183982ff994ffa113778038d7e6787191fb34d4a",
+  "sha256": "651efe1ebe43fc972394e311bdbc1c033091335deec704c2a2926dd14e5a1dea",
   "tipo": "text/html"
  },
  "/pursue-lote-4-pantex-los-alamos-nucleares-2026/": {
   "code": 200,
   "fichero": "pursue-lote-4-pantex-los-alamos-nucleares-2026/index.html",
-  "sha256": "68e4acb50aafca4432ab2dc4ab774ef0ebf824e61b8dc1f2064f0531ebfed7c3",
+  "sha256": "bc35e4b07b0ae6ad574db49f4d516d2081a3ea5cb5ce90edafcc525886f682bb",
   "tipo": "text/html"
  },
  "/pursue-lote-5-memorando-1948-videos-censurados/": {
   "code": 200,
   "fichero": "pursue-lote-5-memorando-1948-videos-censurados/index.html",
-  "sha256": "3aa08e8d0b864bdaa243add3bcb02a806d8929c6038cd3100c79cd8b1daf8751",
+  "sha256": "b79a8724bbac247a3d132c54943bf033a3049a9ee9332fe8f18cef2003ebb83d",
   "tipo": "text/html"
  },
  "/pursue-lote-6-aawsap-tremonton-2026/": {
   "code": 200,
   "fichero": "pursue-lote-6-aawsap-tremonton-2026/index.html",
-  "sha256": "0c842acf3dd1ba67abcdd176381fd492e5d4376dae592c0910ac767146de6f6f",
+  "sha256": "2c4f1a2365c5d7e7b9a97d6e8fef3bd8a14599a0afc2616625e80270ab85d2e4",
   "tipo": "text/html"
  },
  "/pursue-lote-6-forense-15-videos-censura/": {
   "code": 200,
   "fichero": "pursue-lote-6-forense-15-videos-censura/index.html",
-  "sha256": "70a21c968b140675e74b1f77288e8c8f46352772bac85fe7e068552e2ae3f0bd",
+  "sha256": "6697f65553a7aeefa1e73aca7548fd377f420039e51889ed676003f862493e07",
   "tipo": "text/html"
  },
  "/rancho-utah-2010-informe-baass-dia-pursue-lote-7/": {
   "code": 200,
   "fichero": "rancho-utah-2010-informe-baass-dia-pursue-lote-7/index.html",
-  "sha256": "7f8d578c9521cc84206f8e8afb53954893a01fd25b5fdd4b078b8b237429e565",
+  "sha256": "93ff7ae37a5876017765cca9a6eea6c0cf5c5a6823aebe6db7f46108f506245c",
   "tipo": "text/html"
  },
  "/robots.txt": {
@@ -2832,55 +2868,55 @@
  "/roswell-1947-el-misterio-que-cambio-la-historia-de-la-ufologia/": {
   "code": 200,
   "fichero": "roswell-1947-el-misterio-que-cambio-la-historia-de-la-ufologia/index.html",
-  "sha256": "41b189eb3145ee00356384a6b87e6002ba245b621469ed9cf180427496841937",
+  "sha256": "15ac7481b9aca63cf8b2fddab5157eac5c63e2ac048082ff3e63d3bc1c1c13cc",
   "tipo": "text/html"
  },
  "/roswell-1947-preguntas-sin-respuesta-78-anos/": {
   "code": 200,
   "fichero": "roswell-1947-preguntas-sin-respuesta-78-anos/index.html",
-  "sha256": "5bb70051323672c7fe5929273bc497854e4adb401f65dbc92f9e35f0a1601fc2",
+  "sha256": "814901341e4d1387cf2a24146334c594f07da17d239c9c036f2291064a728af0",
   "tipo": "text/html"
  },
  "/roswell-341-video-crater-analisis-forense/": {
   "code": 200,
   "fichero": "roswell-341-video-crater-analisis-forense/index.html",
-  "sha256": "8302eeb7ece8e9603bf10ba8cfe0e4247366221db7ab6b9c6c8acb84ed65aac3",
+  "sha256": "b73f6292e322d4f42a5ba011cfa96a605f3d5183039b48e7d4eefa98fd1b63e2",
   "tipo": "text/html"
  },
  "/rss/": {
   "code": 200,
   "fichero": "rss/index.html",
-  "sha256": "0b99bff2e75cc3dfab1451b00cc672d9438755c1fef659ff53886399749444a8",
+  "sha256": "4d7c9f413361c7b577ffd7664e9dee9f1bfc7208ecd16b0c8a30f0e93d12c9b4",
   "tipo": "application/rss+xml"
  },
  "/segunda-desclasificacion-ovni-mayo-2026/": {
   "code": 200,
   "fichero": "segunda-desclasificacion-ovni-mayo-2026/index.html",
-  "sha256": "fb722147ed57bc9861389b655620f690591cce9ac07a61de804373b0666293ca",
+  "sha256": "2b1f81a02e94b5ad949a65179dcacb8791ff2079683c311e54d14fe38cb69b48",
   "tipo": "text/html"
  },
  "/shag-harbour-1967-canada-no-identificado/": {
   "code": 200,
   "fichero": "shag-harbour-1967-canada-no-identificado/index.html",
-  "sha256": "8a6c8a3b6cb701d32c13544df06aa0de276d1136811f81cb5cb7648113bcbd66",
+  "sha256": "3f441543459fe257b353bfff9f281bcf7fd1545e1699c8bcba5ecfe3cbc6e85d",
   "tipo": "text/html"
  },
  "/sitemap-authors.xml": {
   "code": 200,
   "fichero": "sitemap-authors.xml",
-  "sha256": "eed4c262962d394792fd6fd51b7b53d72912d274f808a6e840090c03703a70ea",
+  "sha256": "682429e11a1eb7f5dcefc939144b5cf8b91e508562d26a8b24f27059921b9b27",
   "tipo": "text/xml"
  },
  "/sitemap-pages.xml": {
   "code": 200,
   "fichero": "sitemap-pages.xml",
-  "sha256": "8266f37cf23fe22bb30bdb50e17fb5dce2654f0a2a5001366a33d05884ca435d",
+  "sha256": "dfe668e62463d62030e26ed2cdd263a4784a0192456c49e64cbd27038f281168",
   "tipo": "text/xml"
  },
  "/sitemap-posts.xml": {
   "code": 200,
   "fichero": "sitemap-posts.xml",
-  "sha256": "60b0c58be6a1c4ccb1f4d775a5c0ca4910152033fdaf1dac3dfa9b023caea329",
+  "sha256": "b3b17a5f8ee9fda445ac963bb920f3d86d56b917940f0d820c3ec7700c4a359d",
   "tipo": "text/xml"
  },
  "/sitemap-tags.xml": {
@@ -2892,7 +2928,7 @@
  "/sitemap.xml": {
   "code": 200,
   "fichero": "sitemap.xml",
-  "sha256": "d2ddd7bb59b9802d5fa71d3d9cd5b2dc7f1b0b129d0f3916abb8ca519843566d",
+  "sha256": "2ebc9bcf2c5276481df46ef0c302cf38973b4bb4a78113ef9bf8f3405ac266f0",
   "tipo": "text/xml"
  },
  "/sitemap.xsl": {
@@ -2904,7 +2940,7 @@
  "/socorro-1964-ovni-lonnie-zamora/": {
   "code": 200,
   "fichero": "socorro-1964-ovni-lonnie-zamora/index.html",
-  "sha256": "95b753b97c443dc22688611b492d1adfb333bb201ee729647261c20bb3c876dd",
+  "sha256": "6b074660678ae8aaf418054bd94208d96166b00065980d72720ad7197843a2bd",
   "tipo": "text/html"
  },
  "/tag/casos-clasicos/": {
@@ -2958,73 +2994,73 @@
  "/tag/desclasificados/": {
   "code": 200,
   "fichero": "tag/desclasificados/index.html",
-  "sha256": "0019a0c17f1c5f98cb6a123e5ea6172f830d7ec541989e60679caa72ec391304",
+  "sha256": "0435049d5ddd943061bcac4f39a775684e273bcc2cfa02ca3e02e05cee192b3f",
   "tipo": "text/html"
  },
  "/tag/desclasificados/page/2/": {
   "code": 200,
   "fichero": "tag/desclasificados/page/2/index.html",
-  "sha256": "6fb1f4323318ea8356cade378016e72fae86b23962cb47a1e4023eb53af982c5",
+  "sha256": "d262239fa93bf978b3df2e140cea764608c2d327abcadbcd522a84ecc7943875",
   "tipo": "text/html"
  },
  "/tag/desclasificados/page/3/": {
   "code": 200,
   "fichero": "tag/desclasificados/page/3/index.html",
-  "sha256": "d40cf638857a656b54753c9fa2e1ba7f8bac207c28ec5c428fa2adc7963280c3",
+  "sha256": "59d369917745912c2e1604211780878e055e62c3358adb49d2e08c5f030f1d0c",
   "tipo": "text/html"
  },
  "/tag/desclasificados/page/4/": {
   "code": 200,
   "fichero": "tag/desclasificados/page/4/index.html",
-  "sha256": "57d2897804770b2753a85c05b6f074ebdb56736eadcb2b362921d323b5c5c835",
+  "sha256": "96094dce1af114561ffe99c784eeed9e7b5a3f22c8ca647891d7229450729f20",
   "tipo": "text/html"
  },
  "/tag/desclasificados/page/5/": {
   "code": 200,
   "fichero": "tag/desclasificados/page/5/index.html",
-  "sha256": "64eec6d4e72565d11d10c067d3f487525a22f2be077bf860e966b9ef015b5b72",
+  "sha256": "d849c72fe0bbf6ea041bd4f725657ff322d3dfa32f7fd859e58b9b1ee7701b01",
   "tipo": "text/html"
  },
  "/tag/investigacion/": {
   "code": 200,
   "fichero": "tag/investigacion/index.html",
-  "sha256": "fe689d4b495fca20bc5e6d9287fbbd8023bdc130cb2ff1727f8e6a8e75c13a7c",
+  "sha256": "3ee63cc0616585898f688fbb345810b024813849db0f1a3995245699d7bb6cfb",
   "tipo": "text/html"
  },
  "/tag/investigacion/page/2/": {
   "code": 200,
   "fichero": "tag/investigacion/page/2/index.html",
-  "sha256": "012c52407a86edf277c665e89222aa323ab80c2c6b1df6a8ccb9ee53dffda63b",
+  "sha256": "3030b1ecf99e2a17361dc564cfaadd07811cb792da979c5146723a3513d262b6",
   "tipo": "text/html"
  },
  "/tag/investigacion/page/3/": {
   "code": 200,
   "fichero": "tag/investigacion/page/3/index.html",
-  "sha256": "761b61febe6ccccc3f8714733403d91da594c12a096ab395001a3e1ba454a260",
+  "sha256": "c9342fa808be5430677dc55150be0d359dc0aa9219197ed70a20c4550812e201",
   "tipo": "text/html"
  },
  "/tag/investigacion/page/4/": {
   "code": 200,
   "fichero": "tag/investigacion/page/4/index.html",
-  "sha256": "81aa642d7d64b19a106cad36f26395b372f1e7fb22d406266769c0f14be12f3c",
+  "sha256": "9a1153e1fe7d32305af80349b0ff2af7cec53a5e7807304990488c146eb93d0a",
   "tipo": "text/html"
  },
  "/tag/investigacion/page/5/": {
   "code": 200,
   "fichero": "tag/investigacion/page/5/index.html",
-  "sha256": "96c8e6d02429a7265be7eb59348f5dae6396820ca26b38cba99a57aa4c4a09c0",
+  "sha256": "f58b3f77122786ff88657802ac602ffb66caac9eb8131151d980a43b12746008",
   "tipo": "text/html"
  },
  "/tag/investigacion/page/6/": {
   "code": 200,
   "fichero": "tag/investigacion/page/6/index.html",
-  "sha256": "4051f804b2cc9a312e0869c654a173e1e9caf068bb635b70356596170666e363",
+  "sha256": "fad749c747ba2e70eeeacd8745c585c17f68155f972142a5b33314bfc7d12e19",
   "tipo": "text/html"
  },
  "/tag/investigacion/page/7/": {
   "code": 200,
   "fichero": "tag/investigacion/page/7/index.html",
-  "sha256": "fe8664a7ee67566bd41584773f4fa51d16116e875b817286edc65948c1323cc5",
+  "sha256": "6d5785e15b90ddbcb9989b80a4cb857bd22cc60e678e984e49944b6b341c08ba",
   "tipo": "text/html"
  },
  "/tag/pursue/": {
@@ -3036,97 +3072,97 @@
  "/tag/uap/": {
   "code": 200,
   "fichero": "tag/uap/index.html",
-  "sha256": "cc9b7a2efb4a9ee9373e9045a0d4333d9a6a8d89cae0b24cb725091b91acca87",
+  "sha256": "51d071e4671ce083138b22eabb7f26c83208545c2c4e7bfcc3ec81d8e442970f",
   "tipo": "text/html"
  },
  "/tag/uap/page/2/": {
   "code": 200,
   "fichero": "tag/uap/page/2/index.html",
-  "sha256": "9804766fb9e63c34079d931fa369f6c92821a070824768bfd1e4da060c8278da",
+  "sha256": "dd45c6949527939202507db65824ad359e94b04f7f0347b9a36ec086d3a452b7",
   "tipo": "text/html"
  },
  "/tag/uap/page/3/": {
   "code": 200,
   "fichero": "tag/uap/page/3/index.html",
-  "sha256": "32763973c9ae711db1d12cc729282bfeec0d3d7dc8caf51ff0692b5f776c4f72",
+  "sha256": "5b03e26c47a131e29575f037e5bec64b8e2eff4e26bb7278efa871e2537e943f",
   "tipo": "text/html"
  },
  "/tag/uap/page/4/": {
   "code": 200,
   "fichero": "tag/uap/page/4/index.html",
-  "sha256": "252f1c8bf798689fd3a337a6e4f21804aaf7850c82208a89ac2095a9828be7be",
+  "sha256": "59569a9aa70558e1ad87b6c2573c00c580c5e7fda17492f39966bbfa2f3d9f91",
   "tipo": "text/html"
  },
  "/talavera-la-real-1976-humanoide-verde/": {
   "code": 200,
   "fichero": "talavera-la-real-1976-humanoide-verde/index.html",
-  "sha256": "2842802fb16fd646e1acf66b88d1db651043183985ac8dc621207e3811f28d28",
+  "sha256": "8d613f1e6624c15d12f050dc54e85d35a4c636c0dd4e4e13ac8961ba3071248d",
   "tipo": "text/html"
  },
  "/tassili-najjer-cabezas-redondas-antiguos-astronautas/": {
   "code": 200,
   "fichero": "tassili-najjer-cabezas-redondas-antiguos-astronautas/index.html",
-  "sha256": "a79fe89afda55de53fe667345ffcf55434c080c3d580e19cca7499ae61ac89a8",
+  "sha256": "ce81d9c236547375a02226280454e6f2a0df582c7e28c834788bbd7435f1ea3d",
   "tipo": "text/html"
  },
  "/teheran-1976-cazas-f-4-ovni/": {
   "code": 200,
   "fichero": "teheran-1976-cazas-f-4-ovni/index.html",
-  "sha256": "5bbfd88666caad4c908cb881d9abc907d15a9381a45b1528d4382637221d3c01",
+  "sha256": "1eadfc23f0bfb4d1be711d0056d3f93ba332304d4a1e0e8a61bbe0e959cfd143",
   "tipo": "text/html"
  },
  "/trans-en-provence-1981-ovni-gepan/": {
   "code": 200,
   "fichero": "trans-en-provence-1981-ovni-gepan/index.html",
-  "sha256": "0920163b395a888316d7a69a13879e9bd355623098f4cfb430e4613223e6ee20",
+  "sha256": "4a4d06b0d447c0f3a470525d75c24f549524e10db427f34243dc72fe24d80ca2",
   "tipo": "text/html"
  },
  "/travis-walton-1975-abduccion-ovni-arizona/": {
   "code": 200,
   "fichero": "travis-walton-1975-abduccion-ovni-arizona/index.html",
-  "sha256": "5c5b554b811d8304fc7697255e4321524c42d7fe13c8af7193158dd78466e96e",
+  "sha256": "4116481064186c76fda1ed3dc177f525fc884336fb712cc5cd7a9400fa47680e",
   "tipo": "text/html"
  },
  "/triangulo-junio-2026-aaro-fbi-dos-expedientes/": {
   "code": 200,
   "fichero": "triangulo-junio-2026-aaro-fbi-dos-expedientes/index.html",
-  "sha256": "bbb4cfe941b262a1e43319920555a246d5ff705058e4aec791af52f9ff904f98",
+  "sha256": "11732e537016cbd8e59b8711b411e5a3ead74e537d3b606d1a5d4fff59f3fdce",
   "tipo": "text/html"
  },
  "/uss-russell-2019-piramides-drones-enjambre/": {
   "code": 200,
   "fichero": "uss-russell-2019-piramides-drones-enjambre/index.html",
-  "sha256": "735731071e3f4f82a4bc5c30d1ed46682edb596b2a6ab91774a3052ed2f40a7a",
+  "sha256": "f527ae54af166d465d9e2b13e041acd9fe350863895d4b8df905355097a2d0ec",
   "tipo": "text/html"
  },
  "/vallecas-1992-atestado-no-dice-paranormal/": {
   "code": 200,
   "fichero": "vallecas-1992-atestado-no-dice-paranormal/index.html",
-  "sha256": "34e60d24cba6269add1df7b643e52e48a9733ca651a3f1152cf42abf2676511a",
+  "sha256": "45f52fd6f931131660716392f4e3e6d37a86bb68919f881331956e5a81747860",
   "tipo": "text/html"
  },
  "/varginha-1996-el-caso-ovni-mas-intrigante-de-brasil/": {
   "code": 200,
   "fichero": "varginha-1996-el-caso-ovni-mas-intrigante-de-brasil/index.html",
-  "sha256": "7566342d21c154796e23bf7a808db24873b5c138a3ad78577414eeb679dd5818",
+  "sha256": "1b5ddd1464da755027d20ced510a53d14bb048879cc7c7d9fae3cbcfbde42061",
   "tipo": "text/html"
  },
  "/vaticano-extraterrestres-iglesia-catolica/": {
   "code": 200,
   "fichero": "vaticano-extraterrestres-iglesia-catolica/index.html",
-  "sha256": "6cc19ec71297661c0f615459b09ddfdd7dafe8a33014d5aaf989b2ca43eb93bd",
+  "sha256": "3ee1ace9aa71f5b6b8f426a48ab4d1164ced2cec031b188be30376ccd663c9a4",
   "tipo": "text/html"
  },
  "/vilas-boas-1957-abduccion-ovni-brasil/": {
   "code": 200,
   "fichero": "vilas-boas-1957-abduccion-ovni-brasil/index.html",
-  "sha256": "92f80bee56b28a6dcb7abb168a298de433b9476c1253e02622639e929a154d6b",
+  "sha256": "bf5fdd0601458f6828ff5e4c13b8dfa8cb40440d84bf110e07fd1a7367976a9b",
   "tipo": "text/html"
  },
  "/westall-1966-ovni-melbourne/": {
   "code": 200,
   "fichero": "westall-1966-ovni-melbourne/index.html",
-  "sha256": "7d66f0ed7e19fe3217063a08dfc007334d04f8d63e820f6935c774a125efea4c",
+  "sha256": "f229aacde5f1e16d33249b4cd0784491c6db6f957a0d0aea8f53ee82560568e4",
   "tipo": "text/html"
  }
 }
