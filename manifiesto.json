@@ -284,7 +284,7 @@
  "/cientificos-muertos-teoria-youtube-casa-blanca-2026/": {
   "code": 200,
   "fichero": "cientificos-muertos-teoria-youtube-casa-blanca-2026/index.html",
-  "sha256": "4fdfde24962d86b6cb118bc427d400602f899bf6709fa2c3809d7e72d8508527",
+  "sha256": "1e1e88d619a66539581da5a1f86327a864b33182882309e08c273bfc5526e406",
   "tipo": "text/html"
  },
  "/colares-1977-operacion-prato-chupa-chupa/": {
@@ -1251,6 +1251,12 @@
   "code": 200,
   "fichero": "content/images/size/w1200/2026/10/222-archivos-ovni-desclasificados-pentagono-2026.webp",
   "sha256": "2f6ae27ff9dfa84b59407465275089c30a8f7b216077983a4b70eabce745f095",
+  "tipo": "image/webp"
+ },
+ "/content/images/size/w1200/2026/10/es-cientificos-muertos-teoria-youtube-casa-blanca-2026-infografia.webp": {
+  "code": 200,
+  "fichero": "content/images/size/w1200/2026/10/es-cientificos-muertos-teoria-youtube-casa-blanca-2026-infografia.webp",
+  "sha256": "61ac38040966440ebf2e940726780b1fd3e83b15f1490679bb1ee0dd97234873",
   "tipo": "image/webp"
  },
  "/content/images/size/w1200/2026/10/es-fragmentos-1962-1964-la-palabra-que-borraron-del-papel-publi-infografia.webp": {
