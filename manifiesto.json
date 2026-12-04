@@ -2682,7 +2682,7 @@
  "/kecksburg-1965-objeto-ejercito-pennsylvania/": {
   "code": 200,
   "fichero": "kecksburg-1965-objeto-ejercito-pennsylvania/index.html",
-  "sha256": "34444549a046a048af8a0a45e77830a6e89292618c4f67284f3ff88eef78b1e1",
+  "sha256": "2a348a0e054632c3ca7838757edabfa1cb38e2c663af3c1ae7c471152bf9af6a",
   "tipo": "text/html"
  },
  "/kenneth-arnold-1947-platillos-volantes/": {
@@ -2910,19 +2910,19 @@
  "/sitemap-authors.xml": {
   "code": 200,
   "fichero": "sitemap-authors.xml",
-  "sha256": "5251a24b5da532064779374eaa582f815536c02e0b7c80702bd02699dfd69d0d",
+  "sha256": "cfd947f77e743e766db14d34565fc8317dcdecd56629a477e0d509f785f2a540",
   "tipo": "text/xml"
  },
  "/sitemap-pages.xml": {
   "code": 200,
   "fichero": "sitemap-pages.xml",
-  "sha256": "98b37149dde8605272354cba55907996e6cefe046d04d6bfba9c28ea4bd8d9b1",
+  "sha256": "9ac777a7c4340b011dd02b88fc4bd1df76004298b076c1773b91c57d7527c786",
   "tipo": "text/xml"
  },
  "/sitemap-posts.xml": {
   "code": 200,
   "fichero": "sitemap-posts.xml",
-  "sha256": "b3b17a5f8ee9fda445ac963bb920f3d86d56b917940f0d820c3ec7700c4a359d",
+  "sha256": "6043ff040039fedf0dfb15b44ddd31bfc853dcda646af2b698e2fec446540ed5",
   "tipo": "text/xml"
  },
  "/sitemap-tags.xml": {
@@ -2934,7 +2934,7 @@
  "/sitemap.xml": {
   "code": 200,
   "fichero": "sitemap.xml",
-  "sha256": "db8d173367ccd8aef77e6924c16e3d662e433d77cd0b551a15fa5acdc68f34cc",
+  "sha256": "5864d9f8ebfd93678193480cadef25da138affa563f37c9a4d1661815653508b",
   "tipo": "text/xml"
  },
  "/sitemap.xsl": {
