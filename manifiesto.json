@@ -2700,7 +2700,7 @@
  "/guia-completa-casos-ovni/": {
   "code": 200,
   "fichero": "guia-completa-casos-ovni/index.html",
-  "sha256": "6b46876b0b077505e05ca24f94e5412e9e5faadc5ca22720d158ccfc5ba300ff",
+  "sha256": "bca52c208d6f182c83142d8fae9e25650ab1b5c5cef8ab1d949cdef9d8da005b",
   "tipo": "text/html"
  },
  "/immaculate-constellation-programa-secreto-pentagon-ovni/": {
@@ -2946,13 +2946,13 @@
  "/sitemap-authors.xml": {
   "code": 200,
   "fichero": "sitemap-authors.xml",
-  "sha256": "736cd208d892d344fca0184dcdb28c2b6111f63f548a6022e63558451f26f841",
+  "sha256": "8c194b0d80c85d4301943d062415ef51a5d0c425083bfddf8f8f770ec4932e51",
   "tipo": "text/xml"
  },
  "/sitemap-pages.xml": {
   "code": 200,
   "fichero": "sitemap-pages.xml",
-  "sha256": "6d03c956c3692d80340ca72ee7a9cf9cc59ad8fa83d1824807c4b47f6a8dce96",
+  "sha256": "32acb6b791ef0f5bf55fef483387183637a8bb74d32f5acfcc962d46a4372faa",
   "tipo": "text/xml"
  },
  "/sitemap-posts.xml": {
@@ -2970,7 +2970,7 @@
  "/sitemap.xml": {
   "code": 200,
   "fichero": "sitemap.xml",
-  "sha256": "bbe6dd6d3337ef23f4eed34263f8fff7b0f4a78bbb479aa7592eecf623601979",
+  "sha256": "cd335c00ee5053f770ff6eb07daf05b0885ca22cf52f3303954dcb2d49f3fb0c",
   "tipo": "text/xml"
  },
  "/sitemap.xsl": {
