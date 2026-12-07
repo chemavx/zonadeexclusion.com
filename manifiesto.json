@@ -1295,6 +1295,12 @@
   "sha256": "7dd5c3de81b1f8085f322d2dfffe85997fb3782ebe579b59ccdf365d13f8ec62",
   "tipo": "image/webp"
  },
+ "/content/images/size/w1200/2026/10/es-spielberg-disclosure-day-2026-pelicula-uap-infografia.webp": {
+  "code": 200,
+  "fichero": "content/images/size/w1200/2026/10/es-spielberg-disclosure-day-2026-pelicula-uap-infografia.webp",
+  "sha256": "a5e71cd5582d40cd20fee30ab8e9fea71eec7e3b638a48ad46e0f50d1750e653",
+  "tipo": "image/webp"
+ },
  "/content/images/size/w1200/2026/10/es-tassili-najjer-cabezas-redondas-antiguos-astronautas-infografia.webp": {
   "code": 200,
   "fichero": "content/images/size/w1200/2026/10/es-tassili-najjer-cabezas-redondas-antiguos-astronautas-infografia.webp",
@@ -2982,7 +2988,7 @@
  "/spielberg-disclosure-day-2026-pelicula-uap/": {
   "code": 200,
   "fichero": "spielberg-disclosure-day-2026-pelicula-uap/index.html",
-  "sha256": "a882fb335258540af8269e2bc331dd2d5c15f4984e54b6eae16acf6679ce5541",
+  "sha256": "d9f476a6432f07c7ea1059c189c3e21d544bc1348c5f96ce19f6663f25e826db",
   "tipo": "text/html"
  },
  "/tag/casos-clasicos/": {
