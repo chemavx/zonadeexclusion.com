@@ -395,6 +395,12 @@
   "sha256": "47b389a6c9bf2767b8224e5b8a28045819c035e97e589532fb309157c7b9c31a",
   "tipo": "image/jpeg"
  },
+ "/content/images/2026/05/zona_exclusion_logo--1--3.png": {
+  "code": 200,
+  "fichero": "content/images/2026/05/zona_exclusion_logo--1--3.png",
+  "sha256": "2692f3c09522a320593d69da32af8c1a1e93b5c5e524c7dc0943ddaff41095dd",
+  "tipo": "image/png"
+ },
  "/content/images/2026/06/congress-uap-hearing-2023-whistleblower-05-score9-pixabay.webp": {
   "code": 200,
   "fichero": "content/images/2026/06/congress-uap-hearing-2023-whistleblower-05-score9-pixabay.webp",
