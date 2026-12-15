@@ -3048,19 +3048,19 @@
  "/sitemap-authors.xml": {
   "code": 200,
   "fichero": "sitemap-authors.xml",
-  "sha256": "9959f760e062f8e2e66e6f6213edb8ef15ede660827a9c2eac57d97b8973e8c9",
+  "sha256": "a943c09dcd2a5a45ea84b6785896b4b9a8364c3342444639c07ac26bdd061561",
   "tipo": "text/xml"
  },
  "/sitemap-pages.xml": {
   "code": 200,
   "fichero": "sitemap-pages.xml",
-  "sha256": "fa5ea108fb380fd48e6bb161a20955caa2923e9eaf6fd83666e8b2752d6ef742",
+  "sha256": "1440b7c2871fa72d4a0c04e1c87c32924f63c125b8ccffcbfae1090ed8c5c20c",
   "tipo": "text/xml"
  },
  "/sitemap-posts.xml": {
   "code": 200,
   "fichero": "sitemap-posts.xml",
-  "sha256": "6fd2959413470d19e70e45e77fead46674811cefae9c345a753d852beaeba510",
+  "sha256": "9e65c9f40e39227e0173b7227f1815ac855df979bc29a85ee03f810dabcf651f",
   "tipo": "text/xml"
  },
  "/sitemap-tags.xml": {
@@ -3072,7 +3072,7 @@
  "/sitemap.xml": {
   "code": 200,
   "fichero": "sitemap.xml",
-  "sha256": "4e5d5d525ba68a73d3250c46fceb5c6cc0949d16ce4df9491ad1521af6038b0c",
+  "sha256": "01ac3595f943f775d1d327c33dc8dcdf86ca3e2f49a96d36870db8c5209caff7",
   "tipo": "text/xml"
  },
  "/sitemap.xsl": {
