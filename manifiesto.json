@@ -32,7 +32,7 @@
  "/about/": {
   "code": 200,
   "fichero": "about/index.html",
-  "sha256": "872924f610518b3b8960939a1df47eb635b7e3fdd0bc4744ee934e6e8872fea1",
+  "sha256": "6a5aaadfc62c4e0bb074695cdbb2d29d375c66fb6d70b5348b2a6b6b6cd7f5bb",
   "tipo": "text/html"
  },
  "/archivos-pursue-uap-bases-nucleares-desclasificado/": {
@@ -3048,13 +3048,13 @@
  "/sitemap-authors.xml": {
   "code": 200,
   "fichero": "sitemap-authors.xml",
-  "sha256": "82ab3abe1e2731c7e9e077710b3265d05e8c36aad5e312c3ebbd78fb5419fa0a",
+  "sha256": "9959f760e062f8e2e66e6f6213edb8ef15ede660827a9c2eac57d97b8973e8c9",
   "tipo": "text/xml"
  },
  "/sitemap-pages.xml": {
   "code": 200,
   "fichero": "sitemap-pages.xml",
-  "sha256": "3cbe3e83e97f99adf88cda946ce89fe7a55cfdcc4a86fa993d29d9fae7c4dff6",
+  "sha256": "fa5ea108fb380fd48e6bb161a20955caa2923e9eaf6fd83666e8b2752d6ef742",
   "tipo": "text/xml"
  },
  "/sitemap-posts.xml": {
@@ -3072,7 +3072,7 @@
  "/sitemap.xml": {
   "code": 200,
   "fichero": "sitemap.xml",
-  "sha256": "cb6ea524bb3a27cedb9b5f02b9a411c44dd9c17c7d974eac86a408cdde3dfc75",
+  "sha256": "4e5d5d525ba68a73d3250c46fceb5c6cc0949d16ce4df9491ad1521af6038b0c",
   "tipo": "text/xml"
  },
  "/sitemap.xsl": {
