@@ -236,7 +236,7 @@
  "/author/chemavx/page/8/": {
   "code": 200,
   "fichero": "author/chemavx/page/8/index.html",
-  "sha256": "565cfa0a708852fa69ff6943dfc493ba8c59127b995b53fbff79bb36e31cdab1",
+  "sha256": "eb59ada007580453fc2aa204a6a3b771c03a8288263ecdd75497761809823322",
   "tipo": "text/html"
  },
  "/batalla-los-angeles-1942-ovni-antiaereo/": {
@@ -2862,7 +2862,7 @@
  "/la-noche-que-el-cielo-se-nego-a-revelar-sus-secretos-el-caso-manises-de-1979/": {
   "code": 200,
   "fichero": "la-noche-que-el-cielo-se-nego-a-revelar-sus-secretos-el-caso-manises-de-1979/index.html",
-  "sha256": "9ceb5ccdb9b896a1f2b7e5d25be439ffc63bb80af696d21b3228721d8305f9b9",
+  "sha256": "76be820faa4627f843e4f594548585d7ee482043ce0f6fbe7425d9d4c180d211",
   "tipo": "text/html"
  },
  "/las-revelaciones-del-pentagono-sobre-uap-un-hito-historico-en-la-busqueda-de-la-verdad-sobre-fenomenos-anomalos-no-identificados/": {
@@ -2952,7 +2952,7 @@
  "/page/8/": {
   "code": 200,
   "fichero": "page/8/index.html",
-  "sha256": "52782a042120828835ecb58ced0e93b0c02f4c12973f068997736c63fbdb34df",
+  "sha256": "25b91571fc27aab1b2bd648b864878cfce3e13b66e07199bda4a05081e6f7e7c",
   "tipo": "text/html"
  },
  "/pascagoula-1973-abduccion-hickson-parker/": {
@@ -3096,13 +3096,13 @@
  "/sitemap-pages.xml": {
   "code": 200,
   "fichero": "sitemap-pages.xml",
-  "sha256": "d3f2c3ca1dc0349c936020f59d6e8f9a0a3af1c092c00377e4560458df510975",
+  "sha256": "1a8fdd3b27b938f0aeaf58ac0e5c2b4500373822be90a1c1b05f068e0824bdba",
   "tipo": "text/xml"
  },
  "/sitemap-posts.xml": {
   "code": 200,
   "fichero": "sitemap-posts.xml",
-  "sha256": "d43c39ee590877be6c18b0b783bc49cd90bc22d19408250979311b09c0b63f62",
+  "sha256": "eb6ac0c15abeb9dadaf29bb3272ebd2f15f8a5ffeb70561857da0a9349f4ddeb",
   "tipo": "text/xml"
  },
  "/sitemap-tags.xml": {
@@ -3114,7 +3114,7 @@
  "/sitemap.xml": {
   "code": 200,
   "fichero": "sitemap.xml",
-  "sha256": "9e2d71dbcb6ef83a24d71dc427df2ae708011ad695356043fffb4facfa0e93e6",
+  "sha256": "3c9e95d6f201448696fe614abb0ef0a59c38989fd919c998c82cb84b4d8f733f",
   "tipo": "text/xml"
  },
  "/sitemap.xsl": {
@@ -3150,13 +3150,13 @@
  "/tag/casos-clasicos/page/3/": {
   "code": 200,
   "fichero": "tag/casos-clasicos/page/3/index.html",
-  "sha256": "f0a40025791ce5c49ebeddab910f5e94ea8bb70161bed9bbb520eb7b04f77b36",
+  "sha256": "99b68b12bf4d7db039b7369471fc0a32effe08a3374b2eb82c2a9da76a334d9f",
   "tipo": "text/html"
  },
  "/tag/casos-espana/": {
   "code": 200,
   "fichero": "tag/casos-espana/index.html",
-  "sha256": "1975aa4087a5bed24b976d1e6b0b83ad5f91320e57cee04593bee63a0ccb85da",
+  "sha256": "293cc6a14e4ec67e177dc2c97810bf6a498992c6a836d9ee4d9f3ad4666f986e",
   "tipo": "text/html"
  },
  "/tag/casos-militares/": {
@@ -3252,7 +3252,7 @@
  "/tag/investigacion/page/7/": {
   "code": 200,
   "fichero": "tag/investigacion/page/7/index.html",
-  "sha256": "ec837f7b703d2d0f156b46da8f2cd6da2b17ea06af2d3fccfc65e8bb78a5a858",
+  "sha256": "91fde4ae52960072a726d2a423fc320b9683d944963e4629ded49ebde914dc0c",
   "tipo": "text/html"
  },
  "/tag/pursue/": {
