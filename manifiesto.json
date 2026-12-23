@@ -2862,7 +2862,7 @@
  "/la-noche-que-el-cielo-se-nego-a-revelar-sus-secretos-el-caso-manises-de-1979/": {
   "code": 200,
   "fichero": "la-noche-que-el-cielo-se-nego-a-revelar-sus-secretos-el-caso-manises-de-1979/index.html",
-  "sha256": "3227ef0d740e08ec8cb33119dce3e06f67f922c19fe679ed812354de1068eaa3",
+  "sha256": "9ceb5ccdb9b896a1f2b7e5d25be439ffc63bb80af696d21b3228721d8305f9b9",
   "tipo": "text/html"
  },
  "/las-revelaciones-del-pentagono-sobre-uap-un-hito-historico-en-la-busqueda-de-la-verdad-sobre-fenomenos-anomalos-no-identificados/": {
@@ -3090,19 +3090,19 @@
  "/sitemap-authors.xml": {
   "code": 200,
   "fichero": "sitemap-authors.xml",
-  "sha256": "e694b74e07681f3a4bffa8c6c83efaa76e78e0b994bf55a33164fe74f4aace8a",
+  "sha256": "123ce08b2fc5ce06495947bce0ea61efcb4bdd1a09ebbe3afc63cfac64cb976f",
   "tipo": "text/xml"
  },
  "/sitemap-pages.xml": {
   "code": 200,
   "fichero": "sitemap-pages.xml",
-  "sha256": "ccd0d01316cc4930248619114ad05870a34c339c5a4c97dcb46432df4c1a02e8",
+  "sha256": "d3f2c3ca1dc0349c936020f59d6e8f9a0a3af1c092c00377e4560458df510975",
   "tipo": "text/xml"
  },
  "/sitemap-posts.xml": {
   "code": 200,
   "fichero": "sitemap-posts.xml",
-  "sha256": "a6fea381cedd0d146db65db92bacc2870e0a31533c05e08e40ee56181fb597ff",
+  "sha256": "d43c39ee590877be6c18b0b783bc49cd90bc22d19408250979311b09c0b63f62",
   "tipo": "text/xml"
  },
  "/sitemap-tags.xml": {
@@ -3114,7 +3114,7 @@
  "/sitemap.xml": {
   "code": 200,
   "fichero": "sitemap.xml",
-  "sha256": "fc3b01db857bba86663d805a76c2c7cbaa9590ff0d3e7ac482dc5a1283c8bdef",
+  "sha256": "9e2d71dbcb6ef83a24d71dc427df2ae708011ad695356043fffb4facfa0e93e6",
   "tipo": "text/xml"
  },
  "/sitemap.xsl": {
